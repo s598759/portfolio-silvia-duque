@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio de Silvia</title>
+<meta name="claude:search" content="Portfolio personal con forma de escritorio de ordenador: cada carpeta es un proyecto de comunicación y marketing en sostenibilidad. Al pulsar una carpeta se abre una ventana con el detalle del proyecto: merchandising, newsletter, página web y redes sociales. Estética de cartel con papel blanco texturizado, titulares en rojo con tipografía condensada y texto en Roboto.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Anton";font-weight:400 900;font-display:swap;src:url(fonts/anton-400.woff2) format("woff2")}
+:root{color-scheme:light dark;--red:#c8102e;--paper:#f3f1ec;--desk:#f3f1ec;--acc:#c8102e;--win:light-dark(#fbfaf7,#1e1a1a);--panel:light-dark(#f3efe9,#2c2424);--ink:light-dark(#231f1f,#f1ebe8);--mute:light-dark(#625a58,#bdb2ae);--line:light-dark(#e6dfd6,#433838);--g:light-dark(#c8102e,#ff8a8f);--disp:'Anton',Impact,'Arial Narrow',sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;font:16px/1.55 Roboto,Arial,Helvetica,sans-serif;color:var(--ink);background:var(--desk);overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0}
+b,strong{font-weight:700}
+a{color:var(--g)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;height:34px;background:var(--red)}
+.desk{position:relative;min-height:calc(100vh - 34px);min-height:calc(100dvh - 34px);display:flex;align-items:center;justify-content:center;padding:clamp(16px,3vh,40px) clamp(16px,4vw,48px);color:#231f1f;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.4 0 0 0 0 0.35 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 30%,#fbfaf7 0,var(--paper) 70%);overflow:hidden}
+.layout{position:relative;width:100%;max-width:1100px;margin:0 auto;text-align:center}
+.hi{font:400 clamp(26px,min(5vw,5.5vh),52px)/1 var(--disp);color:var(--red);margin:0;letter-spacing:.02em;text-transform:uppercase}
+.big{font:400 clamp(72px,min(17vw,20vh),200px)/1 var(--disp);color:var(--red);margin:4px 0 0;text-transform:uppercase;letter-spacing:.03em}
+.role{font:700 clamp(13px,1.6vw,18px)/1.5 Roboto,Arial,sans-serif;letter-spacing:.18em;color:var(--red);text-transform:uppercase;margin:clamp(8px,1.6vh,16px) 0 0}
+.intro0{max-width:70ch;margin:clamp(14px,3vh,30px) auto 0;font-size:17px;color:#3a3333}
+.intro0 p{margin:0 0 8px}
+.tip0{font-size:14px;text-transform:uppercase;letter-spacing:.06em;line-height:1.7;color:#6b6260;margin:10px -10ch 0}@media(max-width:900px){.tip0{margin-inline:0}}
+.icons{display:flex;flex-wrap:nowrap;justify-content:center;gap:8px clamp(8px,3vw,44px);margin-top:clamp(16px,4vh,40px)}
+.ico{display:flex;flex-direction:column;align-items:center;gap:13px;width:auto;flex:0 1 auto;padding:10px 8px;border:0;border-radius:14px;background:transparent;color:#231f1f;text-align:center;transition:background .15s,transform .15s}
+.ico:hover{background:rgba(200,16,46,.07);transform:translateY(-3px)}
+.ico svg{width:clamp(88px,14vh,128px);height:auto;aspect-ratio:104/84;filter:drop-shadow(0 8px 10px rgba(120,10,20,.18))}
+.ico b{white-space:nowrap;font:400 clamp(16px,2.6vw,21px)/1 var(--disp);color:var(--red);text-transform:uppercase;letter-spacing:.02em}
+@media(max-width:600px){.icons{flex-wrap:wrap}.ico{width:150px;gap:10px;padding:6px}.icons{row-gap:4px}.intro0{font-size:15px}}
+</style>
+<div class="bar" aria-hidden="true"></div>
+<main class="desk">
+<div class="layout">
+<p class="hi">Hola, soy</p>
+<h1 class="big">Silvia</h1>
+<p class="role">Digital marketing | Social media | Market research</p>
+<div class="intro0">
+<p>Profesional en <b>marketing digital</b>, especializada en la <b>gestión de redes sociales</b>, la <b>creación de contenidos</b>, la <b>gestión de newsletters</b> y la <b>optimización de páginas web</b>. También cuento con experiencia en el <b>tratamiento y análisis de datos</b>, la elaboración de informes y el <b>seguimiento de resultados</b>.</p>
+<p class="tip0">Descubre algunos de los proyectos en los que he trabajado.<br><b>¡Pulsa sobre una carpeta para visualizar su contenido!</b></p>
+</div>
+<section class="icons" id="icons" aria-label="Proyectos"></section>
+</div>
+</main>
+
+
+<style>
+.veil{position:fixed;inset:0;z-index:10;display:none;place-items:center;padding:clamp(8px,3vw,40px);background:rgba(35,31,31,.45);backdrop-filter:blur(3px)}
+.veil.open{display:grid;animation:fade .18s ease-out}
+.win{width:min(980px,100%);max-height:min(88vh,1000px);display:flex;flex-direction:column;background:var(--win);color:var(--ink);border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);animation:pop .22s ease-out}
+@keyframes fade{from{opacity:0}}@keyframes pop{from{opacity:0;transform:scale(.94) translateY(12px)}}
+.tb{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 18px;background:var(--g);color:#fff}
+:root .tb{background:var(--red)}
+.tb svg{width:26px;height:21px;flex:none;filter:brightness(0) invert(1);opacity:.9}
+.tb h2{font:400 22px/1.3 var(--disp);text-transform:uppercase;letter-spacing:.04em;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.x{width:44px;height:44px;border:0;border-radius:10px;background:rgba(255,255,255,.14);color:#fff;font-size:26px;line-height:1;display:grid;place-items:center}
+.x:hover{background:#231f1f}
+.path{padding:8px 18px;font-size:13px;color:var(--mute);border-bottom:1px solid var(--line);background:var(--panel)}
+.body{overflow:auto;padding:clamp(18px,3vw,34px);overscroll-behavior:contain}
+</style>
+<div class="veil" id="veil">
+<div class="win" role="dialog" aria-modal="true" aria-labelledby="wt">
+<div class="tb"><span id="wi"></span><h2 id="wt"></h2><button class="x" id="x" aria-label="Cerrar">×</button></div>
+<div class="path" id="wp"></div>
+<div class="body" id="wb"></div>
+</div>
+</div>
+
+<style>
+.lead{font:400 clamp(30px,4.4vw,44px)/1 var(--disp);text-transform:uppercase;letter-spacing:.01em;color:var(--g);margin-bottom:10px}
+.intro{font-size:17px;max-width:75ch;margin:0 0 14px}
+.intro+.tags{margin-top:20px}
+.body .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.body .tags li{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:500}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:720px){.two{grid-template-columns:minmax(0,1fr)}}
+.sec{margin:30px 0 12px;font-size:20px;font-weight:700}
+.sec:first-child{margin-top:0}
+.body p{margin:0 0 12px;max-width:70ch}
+.body ul{margin:0 0 14px;padding-left:20px}
+.body li{margin-bottom:6px}
+.pair{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.pair figure{margin:0;text-align:center;flex:0 1 200px}
+.pair img{width:100%;border-radius:8px;box-shadow:0 10px 24px rgba(0,0,0,.18);background:#fff}
+figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 24px}
+.card li+li{margin-top:12px}
+.card .sec{margin-top:0;text-align:center;text-transform:uppercase;color:var(--g);font-size:18px;letter-spacing:.02em}
+.card p,.card li{text-align:justify}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 8px}
+@media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi{background:var(--panel);border-radius:12px;padding:20px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center}
+.kpi b{display:block;white-space:nowrap;font:400 36px/1 var(--disp);color:var(--g);line-height:1.1}
+.kpi span{font-size:14px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}
+.frame{height:520px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+.frame img{display:block;width:100%}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 10px}
+.steps li{counter-increment:s;position:relative;padding:0 0 14px 44px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--g);color:var(--win);display:grid;place-items:center;font-weight:700;font-size:15px}
+.blog{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.blog .hd{background:var(--red);color:#fff;padding:22px 22px 18px}
+.blog .hd h3{font:400 32px/1 var(--disp)}
+.blog .hd span{font-size:13px;opacity:.85}
+.blog .bd{padding:18px 22px}
+.rows{display:grid;gap:8px;margin:8px 0 6px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:14px}
+.row i{display:block;height:22px;border-radius:5px;background:var(--line)}
+.row i s{display:block;height:100%;border-radius:5px;background:var(--g)}
+.row.top i s{background:#231f1f}
+.row em{font-style:normal;text-align:right;font-weight:500}
+.vs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;--old:#a3958f}
+.v{grid-column:span 2}
+.v:nth-child(4){grid-column:2/span 2}
+@media(max-width:600px){.vs{grid-template-columns:repeat(2,minmax(0,1fr))}.v,.v:nth-child(4){grid-column:auto}}
+.v{background:var(--panel);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;text-align:center}
+.v>b{font:400 34px/1.1 var(--disp);color:var(--g);white-space:nowrap}
+.pl{font:700 .8em/1 Roboto,Arial,sans-serif;vertical-align:.08em}
+.vl{font-size:14px;color:var(--mute);line-height:1.3;min-height:2.6em}
+.vb{display:grid;grid-template-columns:minmax(0,1fr) 46px;gap:8px;align-items:center;font-size:13px}
+.vb i{display:block;height:10px;border-radius:5px;background:var(--old,#a3958f)}
+.vb.now i{background:var(--g)}
+.vb em{font-style:normal;text-align:right;color:var(--mute)}
+.vb.now em{color:var(--ink);font-weight:700}
+.key{display:inline-block;width:12px;height:10px;border-radius:3px;background:var(--g);vertical-align:-1px;margin-right:5px}
+.key.old{background:#a3958f}
+.cmp{display:grid;gap:8px}
+.cmp div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:6px 0;font-size:15px}
+.cmp b{color:var(--g)}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:600px){.posts{grid-template-columns:minmax(0,1fr)}}
+.post{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);background:var(--win);transition:border-color .15s,transform .15s}
+.post:hover{border-color:var(--g);transform:translateY(-2px)}
+.post small{color:var(--mute);font-size:13px}
+.post small b{font-size:inherit;color:var(--ink)}
+.post b{font-size:15px}
+.post span{font-size:14px;color:var(--g);font-weight:500;margin-top:auto}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--mute);font-size:13px}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+</style>
+
+<script>
+{
+const F={
+merch:['#9e0c24','#c8102e'],news:['#9e0c24','#c8102e'],web:['#9e0c24','#c8102e'],rrss:['#9e0c24','#c8102e']};
+const folder=(k)=>{const[c1,c2]=F[k];return `<svg viewBox="0 0 104 84" aria-hidden="true"><path d="M4 14a6 6 0 0 1 6-6h28l8 9h48a6 6 0 0 1 6 6v51a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z" fill="${c1}"/><rect x="12" y="20" width="80" height="40" rx="3" fill="#ffffff"/><path d="M2 30a6 6 0 0 1 6-6h88a6 6 0 0 1 6 6l-2 44a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z" fill="${c2}"/><path d="M14 66h30" stroke="${c1}" stroke-width="3" stroke-linecap="round"/><path d="M2 30a6 6 0 0 1 6-6h88a6 6 0 0 1 6 6v3H2z" fill="#fff" opacity=".18"/></svg>`};
+
+const months=['Jun*','Jul','Ago','Sep','Oct','Nov','Dic*'];
+const impr=[1023,8000,2012,8322,9845,4433,1226];
+const fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const bars=(lab,val,unit='')=>{const m=Math.max(...val);return `<div class="rows">${lab.map((l,i)=>`<div class="row${val[i]===m?' top':''}"><span>${l}</span><i><s style="width:${(val[i]/m*100).toFixed(1)}%"></s></i><em>${fmt(val[i])}${unit}</em></div>`).join('')}</div>`};
+
+const cmp=[
+['+\u00a066 %','publicaciones por semana',1.6,2.6,'1,6','2,6'],
+['+\u00a035 %','impresiones por día',145,196,'145','196'],
+['+\u00a089 %','clics por día',10.8,20.5,'10,8','20,5'],
+['+\u00a044 %','reacciones por día',2.5,3.6,'2,5','3,6'],
+['+\u00a03 puntos','tasa de interacción',9.5,12.5,'9,5 %','12,5 %']];
+const posts=[
+['8 de julio de 2026','Reconocimiento a Jesús Tortosa (Centro Yunus)','<b>1.086</b> impresiones · <b>10,0 %</b> de interacción','7480560342885081089'],
+['14 de septiembre de 2026','Celebración de las Fiestas de la Virgen de San Lorenzo','<b>3.464</b> impresiones · <b>8,3 %</b> de interacción','7505206188360245248'],
+['1 de octubre de 2026','Erre Ese - 14º aniversario','<b>1.833</b> impresiones · <b>4,1 %</b> de interacción','7511406319426494464'],
+['8 de octubre de 2026','Cámara de Comercio de Valladolid - 140º aniversario','<b>537</b> impresiones · <b>20,3 %</b> de interacción','7513890545945989120'],
+['9 de octubre de 2026','Fundación EXECyL - 20º aniversario','<b>1.464</b> impresiones · <b>59,5 %</b> de interacción','7514240863410225152'],
+['20 de octubre de 2026','Acto Oficial de Entrega de Certificados efr','<b>734</b> impresiones · <b>41,6 %</b> de interacción','7518267919718326272']];
+
+const P={
+merch:{t:'Merchandising',s:'Marcapáginas con semillas',path:'Escritorio › Proyectos › Merchandising',html:`
+<h3 class="lead" style="text-align:center">Un marcapáginas diferente</h3>
+<p class="intro" style="text-align:justify;margin-inline:auto">En 2026, Erre Ese se incorporó como <b>patrono de la Fundación EXECyL</b>. Ese mismo año, con motivo del <b>20º aniversario de la fundación</b>, diseñé un <b>marcapáginas</b> que se entregó a los asistentes al evento, junto a otros detalles preparados por las otras empresas colaboradoras.</p>
+<p class="intro" style="text-align:justify;margin-inline:auto">El objetivo era crear una pieza coherente con el <b>compromiso de Erre Ese con la sostenibilidad</b>. Por eso, elegí imprimir el marcapáginas en <b>papel de semillas</b> para que, después de usarlo, se pudiera plantar y <b>no generara residuos</b>.</p>
+<ul class="tags" style="justify-content:center"><li>Diseño Gráfico</li><li>Branding</li><li>Eventos Corporativos</li></ul>
+<div class="two" style="max-width:75ch;margin-inline:auto;gap:20px;align-items:stretch">
+<div class="card">
+<h4 class="sec">El Concepto</h4>
+<p>Como el papel lleva semillas y se puede plantar, el diseño del marcapáginas <b>gira en torno a las plantas</b>.</p>
+<p>Por ello, la ilustración, en los <b>colores corporativos</b>, da una pista de lo que los usuarios pueden hacer con&nbsp;él.</p>
+</div>
+<div class="card">
+<h4 class="sec">Dos Caras. Dos Objetivos</h4>
+<ul>
+<li><b>Cara A - Sorprender:</b> “Este papel contiene semillas de flores… <b>¡Plántalo!</b>”</li>
+<li><b>Cara B - Convertir:</b> “¿Quieres que tu empresa sea más sostenible? <b>¡Escanéame y descubre cómo podemos ayudarte!</b>”.</li>
+</ul>
+</div>
+</div>
+<div class="pair" style="margin-top:22px">
+<figure><img src="img/marcapaginas-1.jpg" alt="Cara delantera del marcapáginas: logo de Erre Ese, ramas de hojas rojas y el texto Este papel contiene semillas de flores, ¡Plántalo!"><figcaption><b>Cara A</b></figcaption></figure>
+<figure><img src="img/marcapaginas-2.jpg" alt="Cara trasera del marcapáginas: pregunta ¿Quieres que tu empresa sea más sostenible? y código QR"><figcaption><b>Cara B</b></figcaption></figure>
+</div>`},
+
+news:{t:'Newsletter',s:'Radar ESG en Odoo',path:'Escritorio › Proyectos › Newsletter',html:`
+<h3 class="lead" style="text-align:center">Radar ESG - Una newsletter mensual</h3>
+<p class="intro" style="text-align:justify;margin-inline:auto">Diseñé y maqueté la <b>newsletter mensual</b> en <b>Odoo</b>, un CRM de código abierto.</p>
+<p class="intro" style="text-align:justify;margin-inline:auto">Cada mensaje consiste en dos principales bloques. Primero, un <b>resumen mensual de las novedades normativas y las tendencias más relevantes en sostenibilidad</b>. Segundo, un <b>repaso de lo que ha hecho Erre Ese</b> en ese tiempo, como proyectos propios, asistencia a eventos o colaboraciones con otras organizaciones.</p>
+<p class="intro" style="text-align:justify;margin-inline:auto">También me encargué de <b>crear y organizar la lista de contactos con etiquetas</b>, de forma que cada envío llegase a las personas adecuadas.</p>
+<ul class="tags" style="justify-content:center"><li>CRM</li><li>Email marketing</li><li>Segmentación de Audiencias</li><li>Diseño y Maquetación</li><li>Contenido ESG</li></ul>
+<div class="two" style="gap:20px;align-items:stretch">
+<div class="frame" style="height:auto;min-height:420px;position:relative" tabindex="0" aria-label="Vista previa de la newsletter, se puede desplazar"><img src="img/newsletter.jpg" alt="Newsletter Radar ESG de octubre de 2026 maquetada en Odoo: cabecera, noticias con imagen, blog y pie con contacto" style="position:absolute;inset:0;height:auto"></div>
+<div class="card">
+<h4 class="sec" style="text-align:center">Estructura de cada número</h4>
+<ul>
+<li><b>LO QUE DEBES SABER ESTE MES.</b><br>Seis noticias clave del mes, cada una resumida en dos partes: “Qué pasa” y “Por qué importa”. Todas incluyen un botón de “Más información” que lleva al documento original o a la noticia completa.</li>
+<li><b>QUÉ HEMOS HECHO NOSOTROS.</b><br>Novedades de Erre Ese: nuevos proyectos, reconocimientos o eventos a los que ha asistido el equipo.</li>
+<li><b>DESDE NUESTRO BLOG.</b><br>Tres entradas recientes del blog, presentadas en columnas y con enlace para leer cada artículo completo.</li>
+<li><b>OTRAS NOTICIAS DE INTERÉS.</b><br>Cuatro noticias breves, cada una con enlace a su fuente original.</li>
+<li><b>CONTACTO.</b><br>Se facilita un correo electrónico de contacto para escribir a la consultora y la opción de darse de baja.</li>
+</ul>
+</div>
+<p class="note" style="margin:-12px 0 0;text-align:center">Número de <b>octubre de 2026</b>. Desplázate dentro del recuadro para verla entera.</p>
+</div>`},
+
+web:{t:'Página web',s:'Mejoras y blog',path:'Escritorio › Proyectos › Página web',html:`
+<h3 class="lead" style="text-align:center">Página web - Revisión y contenido</h3>
+<p class="intro" style="text-align:justify;margin-inline:auto">Por un lado, mi trabajo consistió en <b>analizar el contenido de cada sección</b> para detectar qué funcionaba, qué estaba desactualizado y qué fallos estéticos o técnicos había. A partir de ahí, <b>propuse mejoras</b> y preparé el material necesario para aplicarlas.</p>
+<p class="intro" style="text-align:justify;margin-inline:auto">Por otro lado, <b>redacté publicaciones nuevas</b>, como la felicitación de Navidad, para mantener la web activa y cercana. Publicar con regularidad y constancia <b>refuerza la relación con clientes y colaboradores</b>, transmite la <b>identidad de la empresa</b> y favorece el <b>posicionamiento en buscadores</b>.</p>
+<ul class="tags" style="justify-content:center"><li>Auditoría de Contenido</li><li>Propuestas de Mejora</li><li>Redacción de Contenido</li><li>Gestión del Blog</li></ul>
+<div class="two" style="gap:20px;align-items:stretch">
+<div class="card">
+<h4 class="sec">Auditoría de contenido</h4>
+<ul>
+<li><b>ANÁLISIS POR SECCIONES.</b><br>Revisé el contenido de la página web y su coherencia con la marca, además del apartado estético y los fallos técnicos, como botones solapados o que no funcionaban bien.</li>
+<li><b>PROPUESTA DE MEJORAS.</b><br>Presenté al equipo recomendaciones y preparé el material para aplicar esos cambios (textos, iconos e imágenes, logos de nuevos clientes, datos actualizados de los carruseles, etc.)</li>
+<li><b>SEGUIMIENTO DE RESULTADOS.</b><br>Coordiné los cambios con la agencia externa que los implementaba y también comprobé que se aplicaban correctamente.</li>
+</ul>
+</div>
+<div class="card">
+<h4 class="sec">Redacción de contenido</h4>
+<p>Redacté y publiqué la <b>entrada navideña del blog</b>. En esa publicación se repasan los cambios en materia de sostenibilidad, medio ambiente y diversidad que se han producido durante el año y termina con una <b>lista de ideas sencillas para celebrar unas fiestas más sostenibles</b>.</p>
+<p>El análisis contemplaba lo siguiente:</p>
+<ul>
+<li><b>Sostenibilidad:</b> Real Decreto-ley 7/2026 y Plan de Movilidad Sostenible al Trabajo, simplificación de los ESRS y nuevo estándar VS.</li>
+<li><b>Medio ambiente:</b> norma ISO 14001:2026, Reglamento de Envases y Programa de Trabajo 2026-2030 del PNACC.</li>
+<li><b>Erre Ese:</b> lanzamiento de su nueva página web, patronos de la Fundación EXECyL y crecimiento del equipo.</li>
+</ul>
+</div>
+</div>
+<div style="margin-top:24px">
+<div class="frame" style="height:600px" tabindex="0" aria-label="Vista previa de la entrada del blog, se puede desplazar"><img src="img/blog-navidad.jpg" alt="Entrada ¡Feliz Navidad! publicada en el blog de Erre Ese: ilustración navideña, título, autora y texto con las ideas para unas fiestas sostenibles"></div>
+<p class="note" style="margin-top:8px;text-align:center;max-width:none">Entrada publicada en la página web de Erre Ese. Desplázate dentro del recuadro para verla entera.</p>
+</div>
+`},
+
+rrss:{t:'Redes sociales',s:'LinkedIn de Erre Ese',path:'Escritorio › Proyectos › Redes sociales',html:`
+<h3 class="lead" style="text-align:center">LinkedIn - Más contenido y más interacción</h3>
+<p class="intro" style="text-align:justify;margin-inline:auto">Me encargué de la <b>estrategia de comunicación</b>, programando y publicando contenido en <b>redes sociales corporativas</b>. Como resultado, en LinkedIn, <b>los clics por día crecieron un 89&nbsp;%</b> entre junio y diciembre de 2026, en comparación con la primera mitad del año.</p>
+<div class="kpis">
+<div class="kpi"><b>67</b><span>publicaciones</span></div>
+<div class="kpi"><b>34.861</b><span>impresiones</span></div>
+<div class="kpi"><b>3.642</b><span>clics</span></div>
+<div class="kpi"><b>12,5 %</b><span>tasa de interacción</span></div>
+<div class="kpi"><b>642</b><span>reacciones</span></div>
+<div class="kpi"><b>95</b><span>nuevos seguidores</span></div>
+</div>
+<p class="note">Fuente: LinkedIn Analytics, 18/06/2026 – 12/12/2026.</p>
+<div>
+<div>
+<h4 class="sec">Impresiones por mes</h4>
+${bars(months,impr)}
+<p class="note">*Periodo analizado: de 18/06/2026 a 12/12/2026.</p>
+</div>
+</div>
+<h4 class="sec">Algunas publicaciones</h4>
+<div class="posts">${posts.map(p=>`<a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:${p[3]}" target="_blank" rel="noopener"><small>${p[0]}</small><b>${p[1]}</b>${p[2]?`<small>${p[2]}</small>`:''}<span>Ver en LinkedIn ↗</span></a>`).join('')}</div>
+<h4 class="sec">Frente al periodo anterior</h4>
+<div class="vs">${cmp.map(c=>`<div class="v"><b>${c[0].replace('+','<span class="pl">+</span>')}</b><span class="vl">${c[1]}</span><div class="vb"><i style="width:${(c[2]/Math.max(c[2],c[3])*100).toFixed(0)}%"></i><em>${c[4]}</em></div><div class="vb now"><i style="width:${(c[3]/Math.max(c[2],c[3])*100).toFixed(0)}%"></i><em>${c[5]}</em></div></div>`).join('')}</div>
+<p class="note" style="margin-top:12px;text-align:center;max-width:none"><span class="key old"></span>Enero – junio 2026 &nbsp; <span class="key"></span>Junio – diciembre 2026</p>
+<h4 class="sec">Qué he aprendido</h4>
+<ul>
+<li>Las publicaciones que tratan sobre el <b>equipo y los hitos de empresa</b>, como fiestas o aniversarios, son las que consiguen <b>mayor alcance</b>.</li>
+<li>Las <b>crónicas de jornadas y eventos</b> logran las <b>tasas de interacción más altas</b>.</li>
+<li>La comunidad se concentra principalmente en <b>Madrid</b> y en <b>Valladolid</b>, y en los sectores de <b>consultoría</b> y <b>servicios medioambientales</b>.</li>
+</ul>`}
+};
+
+const keys=Object.keys(P);
+const icons=document.getElementById('icons');
+icons.innerHTML=keys.map(k=>`<button class="ico" data-k="${k}" id="ico-${k}">${folder(k)}<b>${P[k].t}</b></button>`).join('');
+
+const veil=document.getElementById('veil'),wb=document.getElementById('wb');
+let last=null;
+function open(k,btn){
+ last=btn||document.getElementById('ico-'+k);
+ document.getElementById('wt').textContent=P[k].t;
+ document.getElementById('wp').textContent=P[k].path;
+ document.getElementById('wi').innerHTML=folder(k);
+ wb.innerHTML=P[k].html;wb.scrollTop=0;
+ veil.classList.add('open');document.body.style.overflow='hidden';
+ document.getElementById('x').focus();
+}
+function close(){
+ if(!veil.classList.contains('open'))return;
+ veil.classList.remove('open');document.body.style.overflow='';
+ if(last)last.focus();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b&&!veil.contains(b))open(b.dataset.k,b)});
+document.getElementById('x').addEventListener('click',close);
+veil.addEventListener('click',e=>{if(e.target===veil)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+
+}
+</script>
+</body>
+</html>
